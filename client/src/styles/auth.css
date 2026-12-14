@@ -1,0 +1,88 @@
+.auth { position: relative; min-height: 100vh; background: var(--page-warm); overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 32px 16px; }
+.stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: top left; pointer-events: none; }
+.abs { position: absolute; }
+.lockup { position: absolute; left: 225px; top: 108px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.lockup__name { display: flex; align-items: center; gap: 4px; font-size: 68px; font-weight: 800; color: var(--ink); line-height: 1.2; }
+.lockup__name i { font-style: normal; background: var(--yellow); font-size: 16px; padding: 5px 12px; border-radius: 999px; align-self: center; margin-left: 4px; }
+.lockup__tag { display: flex; gap: 6px; font-size: 22px; font-weight: 800; padding-top: 2px; }
+.lockup > p { font-size: 14px; color: var(--ink-2); }
+.plate { position: absolute; aspect-ratio: 1; border-radius: 999px; border: solid #fff; overflow: hidden; box-shadow: 0 18px 36px rgba(31, 41, 13, .22); box-sizing: border-box; }
+.plate img { width: 100%; height: 100%; object-fit: cover; }
+.promo-pill { position: absolute; display: flex; align-items: center; gap: 8px; background: #fff; border: 1.5px solid var(--yellow); border-radius: 999px; padding: 9px 16px 9px 14px; font-size: 13px; font-weight: 800; color: var(--green); box-shadow: 0 4px 14px rgba(36, 51, 15, .06); white-space: nowrap; }
+.promo-pill i { width: 10px; height: 10px; border-radius: 50%; background: var(--green); }
+.authcard-wrap { position: relative; z-index: 2; width: min(590px, 100%); }
+@media (min-width: 1100px) { .authcard-wrap { position: absolute; } }
+.authcard { background: #fff; border: 1px solid rgba(228, 233, 220, .7); border-radius: 36px; box-shadow: 0 18px 48px rgba(36, 51, 15, .12); padding: 40px 48px 32px; display: flex; flex-direction: column; align-items: center; gap: 18px; width: 100%; }
+@media (max-width: 520px) { .authcard { padding: 28px 20px; border-radius: 28px; } }
+.authhead { text-align: center; display: flex; flex-direction: column; gap: 10px; align-items: center; }
+.authhead h1 { font-size: 30px; font-weight: 800; line-height: 1.2; }
+.authhead p { font-size: 14px; line-height: 21px; color: var(--ink-2); max-width: 420px; }
+.authform { width: 100%; display: flex; flex-direction: column; gap: 14px; align-items: stretch; }
+.authform .btn { align-self: center; margin-top: 4px; }
+.pill-in { display: flex; align-items: center; gap: 14px; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 9px 18px 9px 10px; box-shadow: 0 4px 14px rgba(36, 51, 15, .06); transition: border-color .15s; cursor: text; }
+.pill-in:focus-within { border: 1.5px solid var(--green); padding: 8.5px 17.5px 8.5px 9.5px; }
+.pill-in.has-err { border-color: #c0432e; }
+.pill-in__ic { width: 42px; height: 42px; border-radius: 999px; background: var(--green); display: grid; place-items: center; flex: none; }
+.pill-in input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; font-size: 14px; font-weight: 600; }
+.pill-in input::placeholder { color: var(--muted); font-weight: 500; }
+.pill-in__eye { display: grid; place-items: center; }
+.authform__row { display: flex; align-items: center; justify-content: space-between; padding: 0 8px; font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.autherr { background: #fdecea; color: #9b2c1f; border-radius: 12px; padding: 10px 14px; font-size: 13px; font-weight: 600; text-align: center; }
+.roles { display: flex; gap: 8px; } .roles > * { flex: 1; }
+.role { display: flex; align-items: center; justify-content: center; gap: 5px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px; padding: 9px 10px; font-size: 12px; font-weight: 600; color: var(--ink-2); }
+.role.is-on { background: var(--green-tint); border: 1.5px solid var(--green); color: var(--green); font-weight: 700; }
+.or { display: flex; align-items: center; gap: 14px; width: 100%; font-size: 12px; color: var(--muted); } .or i { flex: 1; height: 1px; background: var(--line); }
+.gbtn { width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px; padding: 13px 24px; font-size: 13px; font-weight: 700; }
+.gbtn:hover { background: var(--surface); }
+.swap { font-size: 13px; color: var(--ink-2); } .swap a { color: var(--green); font-weight: 800; margin-left: 4px; }
+.mitra-reg { display: flex; flex-direction: column; gap: 12px; padding: 14px; border-radius: 22px; background: var(--surface-2); border: 1px solid var(--line); }
+.mitra-reg__head { display: flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 800; color: var(--green); padding: 0 4px; }
+.auth-split { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media (max-width: 560px) { .auth-split { grid-template-columns: 1fr; } }
+.pill-in--select { cursor: pointer; }
+.pill-in--select select { flex: 1; min-width: 0; border: 0; outline: 0; background: none; font: inherit; font-size: 14px; font-weight: 600; color: var(--ink); appearance: none; cursor: pointer; }
+.auth-note { font-size: 12px; line-height: 1.45; color: var(--ink-2); background: var(--cream); border-radius: 12px; padding: 8px 12px; text-align: center; }
+
+
+
+/* Tablet (768px - 1023px) */
+@media (min-width: 768px) {
+  .lockup__name { font-size: 44px; }
+  .lockup__name i { font-size: 12px; }
+  .lockup__tag { font-size: 18px; }
+  .lockup > p { font-size: 14px; }
+  .promo-pill { font-size: 13px; }
+  .authhead h1 { font-size: 26px; }
+  .authhead p { font-size: 14px; }
+  .pill-in input, .pill-in--select select { font-size: 15px; }
+  .authform__row, .authform__row .linkbtn { font-size: 13px; }
+  .authform .btn { font-size: 15px; }
+  .or { font-size: 12px; }
+  .autherr { font-size: 14px; }
+  .role { font-size: 14px; }
+  .gbtn { font-size: 14px; }
+  .swap { font-size: 13px; }
+}
+
+/* Desktop (>= 1024px) */
+@media (min-width: 1024px) {
+  .lockup__name { font-size: 88px; }
+  .lockup__name i { font-size: 18px; }
+  .lockup__tag { font-size: 36px; }
+  .lockup > p { font-size: 18px; }
+  .promo-pill { font-size: 18px; }
+  .authhead h1 { font-size: 38px; }
+  .authhead p { font-size: 18px; }
+  .pill-in input, .pill-in--select select { font-size: 18px; }
+  .mitra-reg__head { font-size: 15px; }
+  .auth-note { font-size: 14px; }
+  .pill-in__ic { width: 52px; height: 52px; }
+  .pill-in__ic .icon, .pill-in__eye .icon { width: 24px !important; height: 24px !important; }
+  .authform__row, .authform__row .linkbtn { font-size: 18px; }
+  .authform .btn { font-size: 18px; }
+  .autherr { font-size: 18px; }
+  .role { font-size: 18px; }
+  .or { font-size: 16px; }
+  .gbtn { font-size: 18px; }
+  .swap { font-size: 18px; }
+}
